@@ -5,7 +5,7 @@
 
 <div align="center">
 
-<img src="./assets/banner.jpg" width="100%" alt="Leonardo Ciaglia - Developer Banner">
+<img src="./assets/banner.png" width="100%" alt="Leonardo Ciaglia - Developer Banner">
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=1000&color=00FF41&center=true&vCenter=true&width=650&lines=%3E+Benvenuto+nel+mio+profilo...;%3E+Studio+Informatica+%F0%9F%8E%93;%3E+Costruisco+progetti+software+%F0%9F%92%BB;%3E+Imparo%2C+sperimento%2C+miglioro." alt="Typing SVG" />
 
