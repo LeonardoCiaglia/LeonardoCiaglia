@@ -47,28 +47,45 @@ Attualmente mi concentro sullo sviluppo software, sulla programmazione a oggetti
   <img src="https://skillicons.dev/icons?i=react,vite,supabase,mysql,git,github,idea,vscode" />
 </p>
 
-## `03 // PROGETTI IN EVIDENZA`
 
-### 🎓 SC Project
+## `03 // PROGETTO IN EVIDENZA`
 
-Applicazione Java per la gestione della vita universitaria.
+<div align="center">
 
-- Gestione degli insegnamenti e degli esami
-- Organizzazione delle informazioni accademiche
-- Statistiche relative al percorso universitario
+<a href="https://club-calcio.vercel.app/">
+  <img src="./assets/clubcalcetto-preview.png" width="100%" alt="ClubCalcetto - Anteprima applicazione" />
+</a>
 
-`Java` · `Object-Oriented Programming`
+# ⚽ ClubCalcetto
 
-### ⚽ ClubCalcetto
+**Una piattaforma per organizzare e gestire il proprio gruppo di calcetto.**
 
-Applicazione web per la gestione di un gruppo di calcetto.
+[![Live Demo](https://img.shields.io/badge/LIVE-DEMO-00FF41?style=for-the-badge&logo=vercel&logoColor=black)](https://club-calcio.vercel.app/)
+[![Repository](https://img.shields.io/badge/GITHUB-REPOSITORY-161B22?style=for-the-badge&logo=github)](https://github.com/ClubCalcettoRocco/clubCalcio)
 
-- Gestione dei giocatori
-- Registrazione delle partite
-- Statistiche e risultati
-- Database e autenticazione
+</div>
 
-`React` · `Vite` · `Supabase`
+### Funzionalità principali
+
+- ⚽ Organizzazione di partite e composizione delle squadre.
+- 🤖 Assistente AI per bilanciare le formazioni.
+- 📊 Statistiche individuali, classifiche e risultati.
+- 🏆 Votazioni MVP e gestione delle prestazioni.
+- 🔔 Notifiche push e promemoria automatici.
+- 📱 Applicazione installabile come PWA.
+
+### Tecnologie utilizzate
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=react,vite,supabase,js,vercel" />
+</p>
+
+<div align="center">
+
+`Progettazione` · `Sviluppo` · `Database` · `Deploy`
+
+</div>
+
 
 ## `04 // GITHUB STATISTICS`
 
