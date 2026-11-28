@@ -5,7 +5,7 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050505,50:003B18,100:00FF41&height=190&section=header&text=LEONARDO%20CIAGLIA&fontSize=42&fontColor=00FF41&fontAlignY=38&desc=Computer%20Science%20Student%20%7C%20Software%20Developer&descAlignY=60&descSize=16&animation=fadeIn" width="100%" />
+<img src="./assets/banner.jpg" width="100%" alt="Leonardo Ciaglia - Developer Banner">
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=1000&color=00FF41&center=true&vCenter=true&width=650&lines=%3E+Benvenuto+nel+mio+profilo...;%3E+Studio+Informatica+%F0%9F%8E%93;%3E+Costruisco+progetti+software+%F0%9F%92%BB;%3E+Imparo%2C+sperimento%2C+miglioro." alt="Typing SVG" />
 
