@@ -101,7 +101,6 @@ Attualmente mi concentro sullo sviluppo software, sulla programmazione a oggetti
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=LeonardoCiaglia&bg_color=0D1117&color=00FF41&line=00FF41&point=FFFFFF&area=true&hide_border=true" width="100%" />
 
 <img src="https://raw.githubusercontent.com/LeonardoCiaglia/LeonardoCiaglia/output/github-snake.svg" width="100%" alt="GitHub contribution snake" />
 
