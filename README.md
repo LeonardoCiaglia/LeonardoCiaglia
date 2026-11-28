@@ -1,89 +1,119 @@
 
+<!-- ================================================== -->
+<!-- LEONARDO CIAGLIA - GITHUB PROFILE README           -->
+<!-- ================================================== -->
+
 <div align="center">
 
-<!-- Terminal header -->
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&duration=3000&pause=1000&color=00FF41&center=true&vCenter=true&width=600&lines=Ciao%2C+sono+Leonardo+Ciaglia+%F0%9F%91%8B;Studente+di+Informatica+%F0%9F%92%BB;Benvenuto+nel+mio+profilo+GitHub!" alt="Scritta animata" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050505,50:003B18,100:00FF41&height=190&section=header&text=LEONARDO%20CIAGLIA&fontSize=42&fontColor=00FF41&fontAlignY=38&desc=Computer%20Science%20Student%20%7C%20Software%20Developer&descAlignY=60&descSize=16&animation=fadeIn" width="100%" />
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=1000&color=00FF41&center=true&vCenter=true&width=650&lines=%3E+Benvenuto+nel+mio+profilo...;%3E+Studio+Informatica+%F0%9F%8E%93;%3E+Costruisco+progetti+software+%F0%9F%92%BB;%3E+Imparo%2C+sperimento%2C+miglioro." alt="Typing SVG" />
 
 <br/>
 
-```text
-┌──────────────────────────────────────────────────────────┐
-│  LEONARDO@GITHUB                                          │
-│  ------------------------------------------------------  │
-│  OS       : Computer Science Student                     │
-│  Location : Italia 🇮🇹                                    │
-│  Focus    : Software Development                         │
-│  Status   : Sempre alla ricerca di qualcosa da imparare  │
-└──────────────────────────────────────────────────────────┘
-```
+[![GitHub](https://img.shields.io/badge/GitHub-LeonardoCiaglia-00FF41?style=flat-square&logo=github&logoColor=white)](https://github.com/LeonardoCiaglia)
+[![Profile Views](https://komarev.com/ghpvc/?username=LeonardoCiaglia&style=flat-square&color=00FF41&label=VISITE)](https://github.com/LeonardoCiaglia)
 
 </div>
 
-## `whoami`
+---
 
-Sono uno studente di Informatica, appassionato di programmazione e sviluppo software.
-
-Mi piace imparare nuove tecnologie, sperimentare e trasformare le idee in progetti concreti.
-
-- 🎓 Studio Informatica (L-31).
-- 💻 Mi occupo principalmente di programmazione e sviluppo software.
-- ☕ Lavoro con Java e sviluppo applicazioni.
-- 🌐 Mi interessa anche lo sviluppo web.
-- 🚀 Attualmente sto lavorando a nuovi progetti personali.
-
-## `tech_stack`
-
-**Linguaggi**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=java,js,html,css,python,c" />
-</p>
-
-**Strumenti e tecnologie**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,idea,netbeans,supabase,mysql" />
-</p>
-
-## `github_stats`
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=LeonardoCiaglia&show_icons=true&hide_border=true&bg_color=0D1117&title_color=00FF41&text_color=C9D1D9&icon_color=00FF41&include_all_commits=true" />
-
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=LeonardoCiaglia&layout=compact&hide_border=true&bg_color=0D1117&title_color=00FF41&text_color=C9D1D9" />
-
-</div>
-
-## `contributions`
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/LeonardoCiaglia/LeonardoCiaglia/output/github-snake.svg" alt="Animazione dei contributi GitHub" width="100%" />
-
-</div>
-
-## `currently_learning`
+## `01 // CHI SONO`
 
 ```bash
-$ cat learning.txt
+leonardo@github:~$ whoami
 
-> Object Oriented Programming
-> Data Structures & Algorithms
-> Operating Systems
-> Software Development
+> Studente di Informatica (L-31)
+> Appassionato di programmazione e sviluppo software
+> Interessato alla progettazione di applicazioni
+> Sempre alla ricerca di nuove sfide
 ```
 
-## `contact`
+Mi piace comprendere come funzionano le tecnologie, sperimentare nuove soluzioni e trasformare le idee in progetti concreti.
+
+Attualmente mi concentro sullo sviluppo software, sulla programmazione a oggetti e sulla realizzazione di applicazioni.
+
+## `02 // TECH STACK`
+
+### Linguaggi
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=java,js,html,css" />
+</p>
+
+### Framework, database e strumenti
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=react,vite,supabase,mysql,git,github,idea,vscode" />
+</p>
+
+## `03 // PROGETTI IN EVIDENZA`
+
+### 🎓 SC Project
+
+Applicazione Java per la gestione della vita universitaria.
+
+- Gestione degli insegnamenti e degli esami
+- Organizzazione delle informazioni accademiche
+- Statistiche relative al percorso universitario
+
+`Java` · `Object-Oriented Programming`
+
+### ⚽ ClubCalcetto
+
+Applicazione web per la gestione di un gruppo di calcetto.
+
+- Gestione dei giocatori
+- Registrazione delle partite
+- Statistiche e risultati
+- Database e autenticazione
+
+`React` · `Vite` · `Supabase`
+
+## `04 // GITHUB STATISTICS`
 
 <div align="center">
 
-[![GitHub](https://img.shields.io/badge/GitHub-LeonardoCiaglia-00FF41?style=for-the-badge&logo=github&logoColor=white)](https://github.com/LeonardoCiaglia)
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=LeonardoCiaglia&show_icons=true&hide_border=true&bg_color=0D1117&title_color=00FF41&text_color=C9D1D9&icon_color=00FF41&include_all_commits=true" />
+
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=LeonardoCiaglia&layout=compact&hide_border=true&bg_color=0D1117&title_color=00FF41&text_color=C9D1D9" />
+
+</div>
+
+## `05 // CONTRIBUTION ACTIVITY`
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=LeonardoCiaglia&bg_color=0D1117&color=00FF41&line=00FF41&point=FFFFFF&area=true&hide_border=true" width="100%" />
+
+<img src="https://raw.githubusercontent.com/LeonardoCiaglia/LeonardoCiaglia/output/github-snake.svg" width="100%" alt="GitHub contribution snake" />
+
+</div>
+
+## `06 // ATTUALMENTE STO STUDIANDO`
+
+```bash
+leonardo@github:~$ cat learning.txt
+
+[+] Programmazione a Oggetti
+[+] Algoritmi e Strutture Dati
+[+] Sistemi Operativi
+[+] Calcolo Scientifico
+[+] Software Development
+```
+
+## `07 // CONTATTI`
+
+<div align="center">
+
+[![GitHub](https://img.shields.io/badge/GitHub-00FF41?style=for-the-badge&logo=github&logoColor=black)](https://github.com/LeonardoCiaglia)
 
 <br/>
 
-```text
-"Every expert was once a beginner."
-```
+**Grazie per essere passato dal mio profilo!**
+
+`"Ogni esperto è stato un principiante."`
 
 </div>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00FF41,50:003B18,100:050505&height=100&section=footer" width="100%" />
